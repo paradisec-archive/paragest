@@ -1,17 +1,18 @@
-# Welcome to your CDK TypeScript project
+# Paragest
 
-This is a blank project for CDK development with TypeScript.
-
-The `cdk.json` file tells the CDK Toolkit how to execute your app.
+PARADISEC's ingestion pipeline. It picks up files uploaded to S3, checks them against
+[Nabu](https://github.com/paradisec-archive/nabu), converts them to archival and presentation formats, and adds them to
+the catalogue. It runs on AWS and is deployed with CDK.
 
 ## Useful commands
 
-- `npm run build` compile typescript to js
-- `npm run watch` watch for changes and compile
-- `npm run test` perform the jest unit tests
-- `cdk deploy` deploy this stack to your default AWS account/region
-- `cdk diff` compare deployed stack with current state
-- `cdk synth` emits the synthesized CloudFormation template
+- `pnpm install` installs the packages and the git hooks
+- `pnpm run lint` runs every check: types, Biome, Knip and the tests
+- `pnpm run test` runs the tests
+- `pnpm run codegen` regenerates the GraphQL types from Nabu's schema
+- `bin/release <stage|prod> --diff` compares the deployed stack with your checkout
+- `bin/release <stage|prod>` deploys `main`
+- `bin/release stage --branch` deploys the current branch to stage
 
 ## Architecture
 

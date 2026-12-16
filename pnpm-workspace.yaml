@@ -7,8 +7,13 @@ saveTypes: true
 patchedDependencies:
   rtf-parser: patches/rtf-parser.patch
 
+# Lefthook's postinstall installs the git hooks. With the cache, pnpm skips it in every clone after the first.
+sideEffectsCache: false
+
 allowBuilds:
   "@parcel/watcher": false
   "@sentry/cli": false
   esbuild: true
   oxc-resolver: false
+  # Installs the git hooks.
+  lefthook: true

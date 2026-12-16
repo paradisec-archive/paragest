@@ -1,0 +1,19 @@
+# Lefthook config
+# https://lefthook.dev/configuration/
+
+pre-commit:
+  parallel: true
+  jobs:
+    - name: biome
+      run: pnpm run lint:biome
+
+    - name: knip
+      run: pnpm run lint:knip
+
+    - name: types
+      run: pnpm run lint:types
+
+commit-msg:
+  jobs:
+    - name: commitlint
+      run: pnpm exec commitlint --edit {1}
