@@ -53,6 +53,9 @@
   },
   "devDependencies": {
     "@biomejs/biome": "^2.6.4",
+    "@commitlint/cli": "^21.3.0",
+    "@commitlint/config-conventional": "^21.3.0",
+    "@commitlint/types": "^21.3.0",
     "@graphql-codegen/cli": "^7.4.6",
     "@graphql-codegen/client-preset": "^6.2.3",
     "@graphql-typed-document-node/core": "^3.2.0",
@@ -68,6 +71,7 @@
     "cdk-agc": "^2.0.0",
     "esbuild": "^0.28.2",
     "knip": "^6.44.1",
+    "lefthook": "^2.3.3",
     "typescript": "^7.0.2",
     "vitest": "^5.0.5"
   },
