@@ -66,13 +66,9 @@ pnpm run cdk-agc
 
 RELEASE_NAME=$(git rev-parse --short HEAD)
 
-COMMON="--org nabu-d0 --project paragest"
-# shellcheck disable=SC2086 # We do want word splitting here
-pnpm exec sentry-cli releases $COMMON new "$RELEASE_NAME"
-# shellcheck disable=SC2086 # We do want word splitting here
-pnpm exec sentry-cli releases $COMMON set-commits --auto "$RELEASE_NAME"
-# shellcheck disable=SC2086 # We do want word splitting here
-pnpm exec sentry-cli releases $COMMON finalize "$RELEASE_NAME"
+pnpm exec sentry release create "nabu-d0/$RELEASE_NAME" --project paragest
+pnpm exec sentry release set-commits "nabu-d0/$RELEASE_NAME" --auto
+pnpm exec sentry release finalize "nabu-d0/$RELEASE_NAME"
 
 echo "Sentry release $RELEASE_NAME created."
 

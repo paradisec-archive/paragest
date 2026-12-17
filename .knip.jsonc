@@ -1,10 +1,8 @@
 {
-  "$schema": "https://unpkg.com/knip@5/schema-jsonc.json",
+  "$schema": "https://unpkg.com/knip@6/schema-jsonc.json",
   "entry": [
     // CDK
-    "bin/paragest.ts",
     "lib/paragest-stack.ts",
-    "reset.d.ts",
 
     // Our scripts
     "bin/list-failures.mts",
@@ -20,8 +18,7 @@
     "src/audio/*.ts",
     "src/image/*.ts",
     "src/video/*.ts",
-    "src/other/*.ts",
-    "src/tsconfig.json"
+    "src/other/*.ts"
   ],
-  "ignoreDependencies": ["@sentry/cli", "esbuild"]
+  "ignoreDependencies": ["sentry", "esbuild"]
 }

@@ -4,6 +4,9 @@ update:
 autoDedupe: true
 saveTypes: true
 
+lockfile:
+  includeResolutionSettings: true
+
 patchedDependencies:
   rtf-parser: patches/rtf-parser.patch
 
@@ -11,9 +14,9 @@ patchedDependencies:
 sideEffectsCache: false
 
 allowBuilds:
+  # Only compiles from source when asked to; its binary comes from an optional dependency.
   "@parcel/watcher": false
-  "@sentry/cli": false
+  # Checks and links its platform binary; CDK and the Fargate image bundle with it.
   esbuild: true
-  oxc-resolver: false
   # Installs the git hooks.
   lefthook: true
