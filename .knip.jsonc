@@ -20,5 +20,5 @@
     "src/video/*.ts",
     "src/other/*.ts"
   ],
-  "ignoreDependencies": ["@sentry/cli", "esbuild"]
+  "ignoreDependencies": ["sentry", "esbuild"]
 }

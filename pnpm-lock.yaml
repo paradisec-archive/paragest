@@ -295,9 +295,6 @@ importers:
       '@parcel/watcher':
         specifier: ^2.6.0
         version: 2.6.0
-      '@sentry/cli':
-        specifier: ^4.8.0
-        version: 4.8.0
       '@total-typescript/ts-reset':
         specifier: ^0.6.1
         version: 0.6.1
@@ -328,6 +325,9 @@ importers:
       lefthook:
         specifier: ^2.3.3
         version: 2.3.3
+      sentry:
+        specifier: ^4.8.0
+        version: 4.8.0
       typescript:
         specifier: ^7.0.2
         version: 7.0.2
@@ -2080,11 +2080,6 @@ packages:
     resolution: {integrity: sha512-HIRpw5de8VcIpySK4nhkYCQgyGG6uT4LFaSLjExffzNS9Zpm8HJMQj7wzrgku6Y4J2fWFxGJeEE1TmLWpxWXiw==}
     engines: {node: <22.15}
 
-  '@sentry/cli@4.8.0':
-    resolution: {integrity: sha512-1asM3YziFrAdG/Kc39047U4cELuUFkh9yGu7sY+vGnx3kkliiGchDi6lSVewRBpiJTqImTI7me7uOw5b0tv0Ww==}
-    engines: {node: '>=20.0'}
-    hasBin: true
-
   '@sentry/conventions@0.38.0':
     resolution: {integrity: sha512-JMjECG8vRRZUffebxoqx9BVorVd0J0u4t9xJGY3E2VAGce47v/C6JutV+5muoEXHgDrx68OnMFaQA8qNeD/0tw==}
     engines: {node: '>=14'}
@@ -3785,6 +3780,11 @@ packages:
 
   sentry@0.50.0:
     resolution: {integrity: sha512-2BCdoK4xO3mN4c0QTXaMtJBJ9rjL5v1VawaV7Wd605hVWVrpZTipLbjGHEFavS8IliI0W68TGi8CuScbHALPjA==}
+    engines: {node: '>=20.0'}
+    hasBin: true
+
+  sentry@4.8.0:
+    resolution: {integrity: sha512-VN7bXpePTQxafKgrWOXAcVb+PNesMKALIZJyAYHsFkpTx67J05x3KrNt758P5iogaX0t3xhVF/nuom0Zq/OnqQ==}
     engines: {node: '>=20.0'}
     hasBin: true
 
@@ -5869,10 +5869,6 @@ snapshots:
       node-sqlite3-wasm: 0.8.59
     optional: true
 
-  '@sentry/cli@4.8.0':
-    optionalDependencies:
-      '@sentry/cli-sqlite-wasm': 0.8.59
-
   '@sentry/conventions@0.38.0': {}
 
   '@sentry/core@11.27.0':
@@ -7640,6 +7636,10 @@ snapshots:
   semver@7.8.6: {}
 
   sentry@0.50.0: {}
+
+  sentry@4.8.0:
+    optionalDependencies:
+      '@sentry/cli-sqlite-wasm': 0.8.59
 
   set-function-length@1.2.2:
     dependencies:

@@ -61,7 +61,6 @@
     "@graphql-typed-document-node/core": "^3.2.0",
     "@inquirer/prompts": "^10.0.0",
     "@parcel/watcher": "^2.6.0",
-    "@sentry/cli": "^4.8.0",
     "@total-typescript/ts-reset": "^0.6.1",
     "@types/aws-lambda": "^8.10.165",
     "@types/mime-types": "^3.0.1",
@@ -72,6 +71,7 @@
     "esbuild": "^0.28.2",
     "knip": "^6.56.0",
     "lefthook": "^2.3.3",
+    "sentry": "^4.8.0",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   },
