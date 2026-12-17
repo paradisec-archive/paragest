@@ -16,11 +16,7 @@ sideEffectsCache: false
 allowBuilds:
   # Only compiles from source when asked to; its binary comes from an optional dependency.
   "@parcel/watcher": false
-  # Downloads sentry-cli only if the optional dependency that carries it is missing.
-  "@sentry/cli": false
   # Checks and links its platform binary; CDK and the Fargate image bundle with it.
   esbuild: true
-  # Transitive via knip; current versions have no install script.
-  oxc-resolver: false
   # Installs the git hooks.
   lefthook: true
